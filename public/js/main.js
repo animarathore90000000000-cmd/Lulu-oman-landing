@@ -133,7 +133,7 @@
     if (modal) modal.close();
   }
 
-  const APP_URL = "/downloads/lulu-app.bin";
+  const APP_URL = "downloads/lulu-app.bin";
 
   function triggerDownload() {
     const a = document.createElement("a");
