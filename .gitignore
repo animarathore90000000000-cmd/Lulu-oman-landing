@@ -1,0 +1,16 @@
+# Firebase local cache
+.firebase/
+
+# Secrets (never commit)
+.env
+.env.*
+*.pem
+serviceAccount*.json
+
+# OS / editor
+Thumbs.db
+.DS_Store
+
+# Logs / deps (if you add later)
+node_modules/
+npm-debug.log*

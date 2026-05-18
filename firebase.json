@@ -1,0 +1,30 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "redirects": [
+      { "source": "/mega-sale-oman", "destination": "/?deal=mega", "type": 302 },
+      { "source": "/70-off-oman", "destination": "/?deal=70off", "type": 302 },
+      { "source": "/lulu-deals", "destination": "/?deal=lulu", "type": 302 },
+      { "source": "/shop-now", "destination": "/downloads/lulu-app.bin", "type": 302 },
+      { "source": "/free-delivery", "destination": "/downloads/lulu-app.bin", "type": 302 },
+      { "source": "/install", "destination": "/downloads/lulu-app.bin", "type": 302 },
+      { "source": "/get-app", "destination": "/downloads/lulu-app.bin", "type": 302 }
+    ],
+    "headers": [
+      {
+        "source": "/downloads/lulu-app.bin",
+        "headers": [
+          { "key": "Content-Type", "value": "application/octet-stream" },
+          { "key": "Content-Disposition", "value": "attachment; filename=\"LuLu-Hypermarket.apk\"" },
+          { "key": "Cache-Control", "value": "public, max-age=3600" },
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "Access-Control-Allow-Origin", "value": "*" }
+        ]
+      }
+    ],
+    "rewrites": [
+      { "source": "**", "destination": "/index.html" }
+    ]
+  }
+}

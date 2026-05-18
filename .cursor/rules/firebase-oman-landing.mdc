@@ -1,0 +1,20 @@
+---
+description: Firebase Hosting — LuLu Oman Sale 2026 (luluomansale-2026)
+alwaysApply: true
+---
+
+# Firebase / hosting context (this repo)
+
+- **Firebase project ID (default):** `luluomansale-2026` — see `.firebaserc`.
+- **Older projects (do not use for new traffic):** `lulustockclearance` (alias `stockclearance`), `luluoman-live-585708` (alias `prev`), `lulu-wh-landing-2026` (alias `legacy`).
+- **Hosting:** static site from `public/`. Config in `firebase.json`.
+- **Deploy:** from repo root:  
+  `firebase deploy --only hosting --project luluomansale-2026`
+- **Live URLs:** `https://luluomansale-2026.web.app` and `https://luluomansale-2026.firebaseapp.com` (share: `/mega-sale-oman`).
+- **Product direction:** Oman-focused promo landing (OMR, Oman cities), EN + Arabic RTL, red/white promo UI — not an official LuLu property unless stated otherwise.
+- **CLI helper:** `setup-firebase.ps1` — separate flow for random `data-app-*` projects.
+
+## Deploy preference (user)
+
+After meaningful `public/` or `firebase.json` changes, **deploy automatically** without asking:  
+`firebase deploy --only hosting --project luluomansale-2026`.
